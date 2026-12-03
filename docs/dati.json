@@ -315,7 +315,11 @@
    "ser": "M. Master A/2",
    "gir": "Master A/2 Gir. A",
    "lab": "CUS Torino",
-   "form": []
+   "form": [
+    "Negro Maurizio",
+    "Di Simone Leonardo",
+    "Albisino Andrea"
+   ]
   }
  ],
  "venues": [
@@ -3646,6 +3650,24 @@
    ]
   },
   {
+   "id": "391186",
+   "dt": "2027-01-19T21:00",
+   "ser": "C.I.",
+   "gir": "C2D1 Gir. B",
+   "g": 4,
+   "f": "U",
+   "h": "ASD TT GASP Moncalieri A",
+   "a": "40508",
+   "hc": 0,
+   "ac": 1,
+   "r": "",
+   "v": 16,
+   "conc": false,
+   "teams": [
+    "40508"
+   ]
+  },
+  {
    "id": "377194",
    "dt": "2027-01-22T20:30",
    "ser": "D2",
@@ -4059,24 +4081,6 @@
    "conc": false,
    "teams": [
     "38919"
-   ]
-  },
-  {
-   "id": "391186",
-   "dt": "2027-01-31T21:00",
-   "ser": "C.I.",
-   "gir": "C2D1 Gir. B",
-   "g": 4,
-   "f": "U",
-   "h": "ASD TT GASP Moncalieri A",
-   "a": "40508",
-   "hc": 0,
-   "ac": 1,
-   "r": "",
-   "v": 16,
-   "conc": false,
-   "teams": [
-    "40508"
    ]
   },
   {
@@ -5808,7 +5812,7 @@
    ]
   }
  ],
- "updated": "01/12/2026 alle 22:00",
- "updated_iso": "2026-12-01T22:00:50+01:00",
+ "updated": "03/12/2026 alle 03:12",
+ "updated_iso": "2026-12-03T03:12:22+01:00",
  "season": "41"
 }
