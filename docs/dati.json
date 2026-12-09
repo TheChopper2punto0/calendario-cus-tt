@@ -2587,24 +2587,6 @@
    ]
   },
   {
-   "id": "377398",
-   "dt": "2026-12-09T20:30",
-   "ser": "D3",
-   "gir": "Gir. D",
-   "g": 6,
-   "f": "A",
-   "h": "39220",
-   "a": "ASD TT GASP Moncalieri B",
-   "hc": 1,
-   "ac": 0,
-   "r": "",
-   "v": 24,
-   "conc": false,
-   "teams": [
-    "39220"
-   ]
-  },
-  {
    "id": "376831",
    "dt": "2026-12-10T20:30",
    "ser": "D2",
@@ -2656,24 +2638,6 @@
    "conc": false,
    "teams": [
     "38798"
-   ]
-  },
-  {
-   "id": "376572",
-   "dt": "2026-12-11T20:30",
-   "ser": "D1",
-   "gir": "Gir. D",
-   "g": 6,
-   "f": "A",
-   "h": "38826",
-   "a": "TT Vercelli Fly Over Bridge",
-   "hc": 1,
-   "ac": 0,
-   "r": "",
-   "v": 24,
-   "conc": false,
-   "teams": [
-    "38826"
    ]
   },
   {
@@ -2746,6 +2710,24 @@
    "conc": false,
    "teams": [
     "38794"
+   ]
+  },
+  {
+   "id": "376572",
+   "dt": "2026-12-11T21:00",
+   "ser": "D1",
+   "gir": "Gir. D",
+   "g": 6,
+   "f": "A",
+   "h": "TT Vercelli Fly Over Bridge",
+   "a": "38826",
+   "hc": 0,
+   "ac": 1,
+   "r": "",
+   "v": 25,
+   "conc": false,
+   "teams": [
+    "38826"
    ]
   },
   {
@@ -3052,6 +3034,24 @@
    "conc": false,
    "teams": [
     "38798"
+   ]
+  },
+  {
+   "id": "377398",
+   "dt": "2026-12-19T15:00",
+   "ser": "D3",
+   "gir": "Gir. D",
+   "g": 6,
+   "f": "A",
+   "h": "ASD TT GASP Moncalieri B",
+   "a": "39220",
+   "hc": 0,
+   "ac": 1,
+   "r": "",
+   "v": 16,
+   "conc": false,
+   "teams": [
+    "39220"
    ]
   },
   {
@@ -5237,17 +5237,17 @@
   },
   {
    "id": "377426",
-   "dt": "2027-04-06T21:00",
+   "dt": "2027-04-07T20:30",
    "ser": "D3",
    "gir": "Gir. D",
    "g": 6,
    "f": "R",
-   "h": "ASD TT GASP Moncalieri B",
-   "a": "39220",
-   "hc": 0,
-   "ac": 1,
+   "h": "39220",
+   "a": "ASD TT GASP Moncalieri B",
+   "hc": 1,
+   "ac": 0,
    "r": "",
-   "v": 16,
+   "v": 24,
    "conc": false,
    "teams": [
     "39220"
@@ -5345,17 +5345,17 @@
   },
   {
    "id": "376600",
-   "dt": "2027-04-09T21:00",
+   "dt": "2027-04-09T20:30",
    "ser": "D1",
    "gir": "Gir. D",
    "g": 6,
    "f": "R",
-   "h": "TT Vercelli Fly Over Bridge",
-   "a": "38826",
-   "hc": 0,
-   "ac": 1,
+   "h": "38826",
+   "a": "TT Vercelli Fly Over Bridge",
+   "hc": 1,
+   "ac": 0,
    "r": "",
-   "v": 25,
+   "v": 24,
    "conc": false,
    "teams": [
     "38826"
@@ -5812,7 +5812,7 @@
    ]
   }
  ],
- "updated": "08/12/2026 alle 15:27",
- "updated_iso": "2026-12-08T15:27:01+01:00",
+ "updated": "09/12/2026 alle 17:39",
+ "updated_iso": "2026-12-09T17:39:08+01:00",
  "season": "41"
 }
