@@ -2862,7 +2862,7 @@
    "a": "38923",
    "hc": 0,
    "ac": 1,
-   "r": "",
+   "r": "6-1",
    "v": 43,
    "conc": false,
    "teams": [
@@ -2921,24 +2921,6 @@
    "conc": false,
    "teams": [
     "38826"
-   ]
-  },
-  {
-   "id": "376331",
-   "dt": "2026-12-18T21:00",
-   "ser": "C2",
-   "gir": "Gir. C",
-   "g": 7,
-   "f": "A",
-   "h": "A4 Verzuolo ACQUA EVA",
-   "a": "38798",
-   "hc": 0,
-   "ac": 1,
-   "r": "",
-   "v": 5,
-   "conc": false,
-   "teams": [
-    "38798"
    ]
   },
   {
@@ -3038,12 +3020,12 @@
    "gir": "Gir. B",
    "g": 7,
    "f": "A",
-   "h": "11797",
-   "a": "VISIONOTTICA NEW TT PIEVE EMANUELE A",
-   "hc": 1,
-   "ac": 0,
+   "h": "VISIONOTTICA NEW TT PIEVE EMANUELE A",
+   "a": "11797",
+   "hc": 0,
+   "ac": 1,
    "r": "",
-   "v": 1,
+   "v": 7,
    "conc": false,
    "teams": [
     "11797"
@@ -3065,6 +3047,24 @@
    "conc": true,
    "teams": [
     "40516"
+   ]
+  },
+  {
+   "id": "376331",
+   "dt": "2026-12-20T11:00",
+   "ser": "C2",
+   "gir": "Gir. C",
+   "g": 7,
+   "f": "A",
+   "h": "A4 Verzuolo ACQUA EVA",
+   "a": "38798",
+   "hc": 0,
+   "ac": 1,
+   "r": "",
+   "v": 5,
+   "conc": false,
+   "teams": [
+    "38798"
    ]
   },
   {
@@ -5615,12 +5615,12 @@
    "gir": "Gir. B",
    "g": 7,
    "f": "R",
-   "h": "VISIONOTTICA NEW TT PIEVE EMANUELE A",
-   "a": "11797",
-   "hc": 0,
-   "ac": 1,
+   "h": "11797",
+   "a": "VISIONOTTICA NEW TT PIEVE EMANUELE A",
+   "hc": 1,
+   "ac": 0,
    "r": "",
-   "v": 7,
+   "v": 1,
    "conc": false,
    "teams": [
     "11797"
@@ -5699,7 +5699,7 @@
    ]
   }
  ],
- "updated": "17/12/2026 alle 10:47",
- "updated_iso": "2026-12-17T10:47:50+01:00",
+ "updated": "18/12/2026 alle 10:34",
+ "updated_iso": "2026-12-18T10:34:02+01:00",
  "season": "41"
 }
